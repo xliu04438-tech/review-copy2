@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>有巢氏房屋-台東傳廣加盟店好評助手</title>
+    <style>
+        :root {
+            --primary-red: #cf0a2c;
+            --secondary-gold: #f39c12;
+            --google-blue: #4285F4;
+            --bg-color: #f8f9fa;
+        }
+        body { 
+            font-family: "PingFang TC", "Microsoft JhengHei", sans-serif; 
+            margin: 0; padding: 20px 10px;
+            background: linear-gradient(180deg, #ffffff 0%, #f0f2f5 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+        .container { 
+            max-width: 450px; margin: auto; 
+            background: white; border-radius: 24px; 
+            overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            border: 1px solid #eee;
+        }
+        .header { 
+            background: var(--primary-red); color: white; padding: 35px 20px; 
+            text-align: center;
+        }
+        .header h1 { margin: 0; font-size: 26px; letter-spacing: 2px; }
+        .header p { margin: 8px 0 0; opacity: 0.9; font-size: 15px; font-weight: 300; }
+        
+        .content { padding: 25px 20px; }
+        .instruction-text { 
+            text-align: center; color: #666; font-size: 15px; 
+            margin-bottom: 25px; line-height: 1.6;
+        }
+
+        .section-title { 
+            text-align: left; font-weight: bold; color: var(--primary-red);
+            margin: 0 0 15px 5px; font-size: 18px; display: flex; align-items: center;
+        }
+        .section-title::before {
+            content: ""; display: inline-block; width: 6px; height: 20px; 
+            background: var(--primary-red); margin-right: 10px; border-radius: 3px;
+        }
+
+        .copy-list { display: flex; flex-direction: column; gap: 12px; }
+        .copy-item {
+            background: #fff; border: 1.5px solid #f0f0f0; border-radius: 16px;
+            padding: 18px; text-align: left; font-size: 15px; line-height: 1.5;
+            cursor: pointer; transition: all 0.2s ease; position: relative;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        }
+        .copy-item:active { 
+            transform: scale(0.97); 
+            background: #fff9f0; 
+            border-color: var(--secondary-gold);
+            box-shadow: 0 2px 10px rgba(243, 156, 18, 0.1);
+        }
+        .copy-item::after {
+            content: "點擊複製範本"; position: absolute; right: 15px; bottom: 6px;
+            font-size: 11px; color: #ccc; font-weight: bold;
+        }
+
+        .footer-action {
+            background: white; padding: 30px 20px;
+            border-top: 1px solid #eee; text-align: center;
+        }
+        .google-btn {
+            display: block; background: var(--google-blue); color: white;
+            text-decoration: none; padding: 20px; border-radius: 50px;
+            font-weight: bold; font-size: 18px; 
+            box-shadow: 0 10px 20px rgba(66, 133, 244, 0.3);
+            transition: transform 0.2s;
+        }
+        .google-btn:active { transform: translateY(2px); }
+        
+        #toast {
+            visibility: hidden; background: rgba(0,0,0,0.85); color: white;
+            padding: 14px 28px; border-radius: 50px; position: fixed;
+            top: 30px; left: 50%; transform: translateX(-50%); z-index: 1000;
+            font-weight: bold; font-size: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<div id="toast">✅ 已複製好評，請準備貼上</div>
+
+<div class="container">
+    <div class="header">
+        <h1>有巢氏房屋</h1>
+        <p>台東傳廣加盟店｜專業誠信・在地深耕</p>
+    </div>
+
+    <div class="content">
+        <p class="instruction-text">您的鼓勵是我們最大的動力！<br>請選擇下方滿意的範本，點擊即可自動複製：</p>
+
+        <div class="section-title">優秀業務團隊服務</div>
+        <div class="copy-list">
+            <div class="copy-item" onclick="copy('業務人員服務親切，推薦房源非常精準，找房過程感覺非常被重視，大推台東傳廣加盟店！')">🌟 服務親切，房源推薦精準，找房過程感覺被重視。</div>
+            <div class="copy-item" onclick="copy('強烈推薦！業務人員專業且誠懇，不會強行推銷，而是真正站在客戶角度思考需求，非常窩心。')">🤝 業務專業誠懇，不強推，真正站在客戶角度思考。</div>
+            <div class="copy-item" onclick="copy('買賣房屋交給有巢氏傳廣店真的很放心，效率很高，服務流程順暢，推薦給有需求的朋友！')">✨ 辦事效率非常高，交給他們真的很放心，真心推薦。</div>
+            <div class="copy-item" onclick="copy('業務對台東當地的行情了解非常透徹，提供的分析數據很有參考價值，展現極高的職業素養。')">📈 對當地行情了解透徹，分析數據極具參考價值，很專業。</div>
+            <div class="copy-item" onclick="copy('感謝業務人員耐心帶看，對於房屋優缺點都如實相告，不馬虎也不隱瞞，感覺非常可靠。')">🏘️ 耐心帶看且如實告知房屋優缺點，是非常可靠的業務。</div>
+            <div class="copy-item" onclick="copy('回覆速度超快！不管是細節詢問還是流程確認，業務都很盡責地回答問題，服務品質一級棒。')">⚡ 回覆速度快，盡責回答問題，服務品質真的沒話說。</div>
+            <div class="copy-item" onclick="copy('找房找了好久，最後是在這裡找到理想的家，業務的耐心與專業度比其他品牌更好，很滿意！')">🏡 終於在這裡找到理想的家，服務品質比其他品牌更好。</div>
+            <div class="copy-item" onclick="copy('業務人員議價能力強，專業度十足，幫我們爭取到很合理的價格，非常感謝這次的協助。')">💰 議價能力強，爭取到合理價格，滿意這次的合作。</div>
+            <div class="copy-item" onclick="copy('從看房、簽約到順利交屋，業務的全程陪同與細心叮嚀讓我們感到很溫暖也很有安全感。')">🛡️ 全程陪同有安全感，從看房到交屋都讓人感到暖心。</div>
+            <div class="copy-item" onclick="copy('有巢氏傳廣店的團隊非常有活力且處理問題態度積極，是台東地區仲介服務的一流選擇！')">🔥 團隊充滿活力熱情，處理問題積極，台東仲介首選。</div>
+        </div>
+    </div>
+
+    <div class="footer-action">
+        <p style="margin-bottom:15px; font-weight:bold; color:#444;">👇 複製後請點擊下方按鈕貼上 👇</p>
+        <a href="https://share.google/JNNz5pKEad6CN7RbL" class="google-btn" target="_blank">前往 Google 發表五星好評</a>
+    </div>
+</div>
+
+<script>
+    function copy(text) {
+        navigator.clipboard.writeText(text).then(() => {
+            const toast = document.getElementById("toast");
+            toast.style.visibility = "visible";
+            setTimeout(() => { toast.style.visibility = "hidden"; }, 2500);
+        });
+    }
+</script>
+
+</body>
+</html>
